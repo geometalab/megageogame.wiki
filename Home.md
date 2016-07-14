@@ -1,12 +1,13 @@
-Website:
-* git.hsr.ch obsolete
+Websites:
+* ArcGIS Online
+* Source: github (git.hsr.ch obsolete)
 * herokuapp - Weblinks:
  * http://megageogame2016sek1.herokuapp.com/
  * http://megageogame2016sek2.herokuapp.com/
 
 Notizen:
 * Start Server (Port 5000?): % python mega_geom_game.py
-* heroku Tools 
+* Heroku Tools: 
  * zum Hinzufügen von Workers
  * Resources verwenden zum Heroku PG 
 
