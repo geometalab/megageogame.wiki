@@ -5,11 +5,15 @@ Website:
  * http://megageogame2016sek2.herokuapp.com/
 
 Notizen:
-* Eigener Account für herokuapp (rkrucker): xxx; deployment über "Procfile" und Heroku Dashboard https://dashboard.heroku.com/
 * Start Server (Port 5000?): % python mega_geom_game.py
 * heroku Tools 
-** zum Hinzufügen von Workers
-** Resources verwenden zum Heroku PG 
+ * zum Hinzufügen von Workers
+ * Resources verwenden zum Heroku PG 
+
+Items for 2017...
+* Eigener Account für herokuapp (rkrucker): xxx; deployment über "Procfile" und Heroku Dashboard https://dashboard.heroku.com/
+* Umstellen von Ajax auf Websockets
+* Entkoppeln von xxx
 
 What's new compared to 2014:
 * Refactored
