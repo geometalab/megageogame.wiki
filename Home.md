@@ -1,8 +1,8 @@
 Website:
 * git.hsr.ch obsolete
 * herokuapp - Weblinks:
-** http://megageogame2016sek1.herokuapp.com/
-** http://megageogame2016sek2.herokuapp.com/
+ * http://megageogame2016sek1.herokuapp.com/
+ * http://megageogame2016sek2.herokuapp.com/
 
 Notizen:
 * Eigener Account für herokuapp (rkrucker): xxx; deployment über "Procfile" und Heroku Dashboard https://dashboard.heroku.com/
